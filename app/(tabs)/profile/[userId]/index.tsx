@@ -15,12 +15,12 @@ import {
 } from "lucide-react-native";
 import React, { useId } from "react";
 import {
-  SafeAreaView,
   ScrollView,
   Text,
   View,
   TouchableOpacity,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { GroupCard } from "~/components/group-card";
 import { MemberCard } from "~/components/member-card";
 import { SessionCard } from "~/components/session-card";

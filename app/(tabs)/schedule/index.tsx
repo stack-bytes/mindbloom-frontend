@@ -6,7 +6,8 @@ import {
 import { useNavigation, useRouter } from "expo-router";
 import { MapPinIcon, Users } from "lucide-react-native";
 import React from "react";
-import { SafeAreaView, Text, TouchableOpacity, View } from "react-native";
+import { Text, TouchableOpacity, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import {
   AgendaList,
   CalendarProvider,

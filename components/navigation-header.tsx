@@ -3,11 +3,13 @@ import { Button } from "./ui/button";
 import { ArrowLeftIcon, EllipsisIcon } from "lucide-react-native";
 import { NAV_THEME } from "~/lib/constants";
 
-import { BottomTabHeaderProps } from "@react-navigation/bottom-tabs";
-import { NativeStackHeaderProps } from "@react-navigation/native-stack";
 import { useRouter } from "expo-router";
-//
-type propsType = BottomTabHeaderProps | NativeStackHeaderProps;
+
+type propsType = {
+  options: {
+    headerTitle?: unknown;
+  };
+};
 
 export const NavigationHeader = (props: propsType) => {
   const router = useRouter();

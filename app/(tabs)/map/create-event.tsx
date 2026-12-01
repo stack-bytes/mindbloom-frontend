@@ -1,5 +1,6 @@
 import React from "react";
-import { SafeAreaView, Text, View } from "react-native";
+import { Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { addNewEvent } from "~/actions/event";
 import { fetchAllGroups, fetchUserGroups } from "~/actions/group";
 import { Button } from "~/components/ui/button";

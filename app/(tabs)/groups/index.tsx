@@ -2,11 +2,11 @@ import { useFocusEffect } from "expo-router";
 import { FilterIcon, PlusIcon, UsersRound } from "lucide-react-native";
 import React from "react";
 import {
-  SafeAreaView,
   SectionList,
   TouchableOpacity,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import {
   createNewGroup,
   fetchAllGroups,

@@ -15,7 +15,7 @@ import {
   addUserInterests,
   deleteUserInterest,
 } from "~/actions/user";
-import { useNavigation } from "@react-navigation/native";
+import { useNavigation } from "expo-router/react-navigation";
 import { ENDPOINT } from "~/lib/config";
 import { User } from "~/types/user";
 import { useRouter } from "expo-router";

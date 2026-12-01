@@ -5,7 +5,7 @@ import { Text } from "./ui/text";
 import { NAV_THEME } from "~/lib/constants";
 
 export interface IHeaderProps {
-  icon: React.ReactElement;
+  icon: React.ReactElement<{ size?: number; color?: string }>;
   title: string;
   subtitle?: string;
 

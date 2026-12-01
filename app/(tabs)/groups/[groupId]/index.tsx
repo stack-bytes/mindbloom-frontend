@@ -11,12 +11,12 @@ import {
 } from "lucide-react-native";
 import React from "react";
 import {
-  SafeAreaView,
   ScrollView,
   Text,
   TouchableOpacity,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { addNewEvent, fetchAllUserEvents, mapEvent } from "~/actions/event";
 import { fetchGroupById, joinGroup, leaveGroup } from "~/actions/group";
 import { MemberCard } from "~/components/member-card";
