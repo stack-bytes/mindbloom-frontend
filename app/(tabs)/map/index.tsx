@@ -15,7 +15,8 @@ import {
   Users,
 } from "lucide-react-native";
 import React from "react";
-import { SafeAreaView, Text, View } from "react-native";
+import { Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import MapView, { Marker, Region } from "react-native-maps";
 import { fetchAllUserEvents } from "~/actions/event";
 import { Avatar, AvatarFallback, AvatarImage } from "~/components/ui/avatar";
